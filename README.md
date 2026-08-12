@@ -30,6 +30,22 @@ Why you should try OpenEverest:
 
 [Discover all the features and capabilities of OpenEverest](https://openeverest.io/) and see how it can transform your database management experience.
 
+## Security
+
+### Password Policy Best Practices
+
+When configuring OpenEverest, follow these password policy recommendations:
+
+- **Minimum length**: Use passwords of at least 12 characters
+- **Complexity**: Include uppercase, lowercase, numbers, and special characters
+- **Rotation**: Change admin passwords every 90 days
+- **Unique credentials**: Use different passwords for each admin account
+- **Avoid defaults**: Change the default admin password immediately after installation
+- **Use a password manager**: Store credentials securely rather than writing them down
+- **Enable MFA**: Where supported, enable multi-factor authentication for admin accounts
+
+For more security guidance, see the [OpenEverest security documentation](https://openeverest.io/documentation/current/).
+
 ## Documentation
 
 For comprehensive information about OpenEverest, see the [documentation](https://openeverest.io/documentation/current/).
